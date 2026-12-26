@@ -1,4 +1,38 @@
-# GitHub Repository Bootstrap
+# VisualIntelligenceMesh
+
+**Status: candidate shared capability — product implementation and release readiness are deferred.**
+
+VisualIntelligenceMesh is the proposed canonical home for reusable visual inference primitives: model adapters, preprocessing, detection, segmentation, classification, tracking, visual embeddings, and evidence-linked outputs. Consuming products own their domain taxonomies, policies, and decisions.
+
+**Distribution principle: PACKAGE/EXTEND first.** Prefer versioned libraries, SDKs, model adapters, and stable contracts consumed inside product-owned workflows. Do not create a standalone hosted vision service unless independent deployment/versioning is justified by confirmed consumer needs.
+
+## Explicit Video-Service boundary
+
+This repository is a proposed shared visual-primitives capability. It is **not** the separate greenfield Video Intelligence Analysis Engine described by Video-Service's Engineering Decision Document v2. Do not assume the systems are identical or merge their scopes without an explicit portfolio decision.
+
+Video-Service remains the separate transcode provider. Its engine integration must use the versioned gRPC contract tracked in Video-Service Issue #613. This repository does not replace Video-Service ingest, transcoding, clip extraction, packaging, or delivery APIs.
+
+## Ownership and consumer boundaries
+
+- Consumers own vertical taxonomies, business policy, UX, and final decisions.
+- VisualIntelligenceMesh may provide reusable image/frame inference and evidence outputs.
+- Planning consumer mappings are not confirmed adopters.
+- No consumer integration, model, or data source is assumed available until its maintainer, contract, version, permissions, and operational status are verified.
+
+## Readiness gates
+
+Implementation and release remain deferred until:
+- A canonical accountable maintainer and support commitment are named.
+- At least two actual consumers confirm the shared capability and requirements.
+- Versioned contracts define model adapters, preprocessing, detection/segmentation/classification/tracking outputs, embeddings, and evidence references.
+- Supported runtimes, dependency policy, compatibility, deprecation, and model provenance strategy are approved.
+- Consumer-facing conformance fixtures cover image/frame formats, malformed inputs, uncertainty, missing detections, model-version drift, and evidence traceability.
+- Data rights, image/video permissions, privacy, retention/deletion, tenant boundaries, and source provenance are documented.
+- Evidence demonstrates that package/SDK/adapter is the smallest suitable distribution form.
+
+**Naming status:** VisualIntelligenceMesh is a provisional planning identity, not trademark-cleared.
+
+Do not claim production vision accuracy, model coverage, or consumer adoption. No hosted service or consumer-specific taxonomy/policy is implemented or verified.
 
 [GitHub Repository Bootstrap — repository template for AI agent pending-work recovery](https://mojtaba-arvin.github.io/github-repository-bootstrap/)
 
